@@ -1,31 +1,28 @@
 # Latest Releases
 
-*Last updated: 2026-11-12 00:01:28 UTC*
+*Last updated: 2026-11-20 00:01:34 UTC*
 
 ## Aztec CLI
 
-**Latest Version:** v6.0.0
+**Latest Version:** v6.1.0
 
-**Published:** 2026-10-22T12:20:46Z
+**Published:** 2026-11-19T10:59:01Z
 
-**URL:** https://github.com/AztecProtocol/aztec-packages/releases/tag/v6.0.0
+**URL:** https://github.com/AztecProtocol/aztec-packages/releases/tag/v6.1.0
 
 **Release Notes:**
 
 ```
-   v5   L1 ▕░░░░░░░░░░░░░░░░░░░░░░░░░░░░░▏ L2    24–108s
-   v6   L1 ▕████████▏ L2                          12–30s
-
-                   A Z T E C  ·  6 · 0 · 0
+   B A R R E T E N B E R G  ·  L 1  ·  6 · 1 · 0
 ```
 
-**Date:** 2026-10-22 · **Tag:** `v6.0.0` · **Baseline:** `v5.2.1` · Major release
+**Date:** 2026-11-19 · **Tag:** `v6.1.0` · **Baseline:** `v6.0.0` · Minor release, no protocol changes
 
-npm: `@aztec-foundation/bb.js@6.0.0` (note the new `@aztec-foundation` scope) · crates.io: `barretenberg-rs 6.0.0` · Noir: `v1.0.0-rc.3`
+npm: `@aztec-foundation/bb.js@6.1.0` · crates.io: `barretenberg-rs 6.1.0` · Noir: `v1.0.0-rc.3` (unchanged)
 
 ## Summary
 
-v6.0.0 is the protocol, proving system and L1 contracts behind the v6 rollup proposed i
+v6.1.0 is a maintenance release on the v6 line. It brings Barretenberg hardening and memory work, a world-state fix, and the governance payload that configures per-registry sequencer rewards through the AZIP-31 reward
 
 ---
 
