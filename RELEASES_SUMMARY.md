@@ -1,6 +1,6 @@
 # Latest Releases
 
-*Last updated: 2026-11-20 00:01:34 UTC*
+*Last updated: 2026-12-03 00:02:11 UTC*
 
 ## Aztec CLI
 
@@ -52,25 +52,20 @@ Upgrade as soon as possible to avoid node downtime.
 
 ## Nethermind
 
-**Latest Version:** 2.2.2
+**Latest Version:** 2.3.0
 
-**Published:** 2026-10-26T16:59:58Z
+**Published:** 2026-12-02T15:21:33Z
 
-**URL:** https://github.com/NethermindEth/nethermind/releases/tag/2.2.2
+**URL:** https://github.com/NethermindEth/nethermind/releases/tag/2.3.0
 
 **Release Notes:**
 
-# Release notes
+# Nethermind 2.3.0
 
-A patch release on top of 2.2.1 with the October 2026 out-of-band .NET security updates. See the [Microsoft announcement](https://devblogs.microsoft.com/dotnet/dotnet-october-2026-oob-security-updates/) for details of the fixed vulnerabilities.
+## Hoodi operators: upgrade before Glamsterdam
 
-There are no Nethermind code, database-format, or configuration changes, so you can upgrade in place from any 2.2.x version. Consensus behavior and fork schedules are the same as in 2.2.1.
-
-## Overview
-
-2 changes since 2.2.1:
-
-
+> [!IMPORTANT]
+> **Upgrade Nethermind on Hoodi to 2.3.0 before 15 December 2026 at 19:12:24 UTC (epoch 143,616).** Hoodi activates Glamsterdam at that time: Amsterdam on the execution layer and Gloas on the consensus layer. If you run a separate consensus client, make sure it also supports the Hoodi fork. This fork schedule does not apply to Ethereum mainnet or other networks. [Nethermind fork support](https://github.com/Ne
 
 ---
 
