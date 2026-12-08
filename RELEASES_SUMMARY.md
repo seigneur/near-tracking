@@ -1,6 +1,6 @@
 # Latest Releases
 
-*Last updated: 2026-12-03 00:02:11 UTC*
+*Last updated: 2026-12-08 00:01:11 UTC*
 
 ## Aztec CLI
 
@@ -28,25 +28,25 @@ v6.1.0 is a maintenance release on the v6 line. It brings Barretenberg hardening
 
 ## NEAR Protocol
 
-**Latest Version:** 2.14.1
+**Latest Version:** 2.15.0
 
-**Published:** 2026-11-11T14:03:30Z
+**Published:** 2026-12-07T14:25:35Z
 
-**URL:** https://github.com/near/nearcore/releases/tag/2.14.1
+**URL:** https://github.com/near/nearcore/releases/tag/2.15.0
 
 **Release Notes:**
 
 ```
-CODE_COLOR: CODE_RED_MAINNET, CODE_RED_TESTNET
-RELEASE_VERSION: 2.14.1
-PROTOCOL_UPGRADE: FALSE
-DATABASE_UPGRADE: FALSE
-SECURITY_UPGRADE: TRUE
+CODE_COLOR: CODE_YELLOW_MAINNET
+RELEASE_VERSION: 2.15.0
+PROTOCOL_UPGRADE: TRUE
+DATABASE_UPGRADE: TRUE
+SECURITY_UPGRADE: FALSE
 ```
 
-This release fixes critical flaws in nearcore that could cause node crash/DoS.
-Upgrade as soon as possible to avoid node downtime.
+# External contract calls
 
+2.15 adds external contract calls ([NEP-667](https://github.com/near/NEPs/pull/667)). An external call is a new kind of transaction that carries a contract's name and a payload. The contract decides in its `__external_call` method whether to accept the call. It then pays for the call from its own balance. Checking a signature, a nonce a
 
 ---
 
