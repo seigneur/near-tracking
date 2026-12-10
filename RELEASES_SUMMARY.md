@@ -1,6 +1,6 @@
 # Latest Releases
 
-*Last updated: 2026-12-08 00:01:11 UTC*
+*Last updated: 2026-12-10 00:01:17 UTC*
 
 ## Aztec CLI
 
@@ -28,25 +28,26 @@ v6.1.0 is a maintenance release on the v6 line. It brings Barretenberg hardening
 
 ## NEAR Protocol
 
-**Latest Version:** 2.15.0
+**Latest Version:** 2.15.1
 
-**Published:** 2026-12-07T14:25:35Z
+**Published:** 2026-12-09T14:00:10Z
 
-**URL:** https://github.com/near/nearcore/releases/tag/2.15.0
+**URL:** https://github.com/near/nearcore/releases/tag/2.15.1
 
 **Release Notes:**
 
 ```
-CODE_COLOR: CODE_YELLOW_MAINNET
-RELEASE_VERSION: 2.15.0
-PROTOCOL_UPGRADE: TRUE
-DATABASE_UPGRADE: TRUE
+CODE_COLOR: CODE_GREEN_MAINNET
+RELEASE_VERSION: 2.15.1
+PROTOCOL_UPGRADE: FALSE
+DATABASE_UPGRADE: FALSE
 SECURITY_UPGRADE: FALSE
 ```
 
-# External contract calls
+This release contains a fix for `pinet` (a private NEAR protocol network).
+It doesn't contain any changes for nodes running on `testnet` or `mainnet`.
 
-2.15 adds external contract calls ([NEP-667](https://github.com/near/NEPs/pull/667)). An external call is a new kind of transaction that carries a contract's name and a payload. The contract decides in its `__external_call` method whether to accept the call. It then pays for the call from its own balance. Checking a signature, a nonce a
+There is no need to upgrade mainnet nodes from 2.15.0 to 2.15.1 (but it's fine to do so).
 
 ---
 
