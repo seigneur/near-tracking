@@ -1,6 +1,6 @@
 # Latest Releases
 
-*Last updated: 2026-12-10 00:01:17 UTC*
+*Last updated: 2026-12-20 00:01:04 UTC*
 
 ## Aztec CLI
 
@@ -28,26 +28,24 @@ v6.1.0 is a maintenance release on the v6 line. It brings Barretenberg hardening
 
 ## NEAR Protocol
 
-**Latest Version:** 2.15.1
+**Latest Version:** 2.15.2
 
-**Published:** 2026-12-09T14:00:10Z
+**Published:** 2026-12-19T08:08:42Z
 
-**URL:** https://github.com/near/nearcore/releases/tag/2.15.1
+**URL:** https://github.com/near/nearcore/releases/tag/2.15.2
 
 **Release Notes:**
 
 ```
-CODE_COLOR: CODE_GREEN_MAINNET
-RELEASE_VERSION: 2.15.1
+CODE_COLOR: CODE_RED_MAINNET, CODE_RED_TESTNET
+RELEASE_VERSION: 2.15.2
 PROTOCOL_UPGRADE: FALSE
 DATABASE_UPGRADE: FALSE
-SECURITY_UPGRADE: FALSE
+SECURITY_UPGRADE: TRUE
 ```
 
-This release contains a fix for `pinet` (a private NEAR protocol network).
-It doesn't contain any changes for nodes running on `testnet` or `mainnet`.
+This release fixes critical flaws in nearcore networking code that could prevent a node from processing incoming messages. Upgrade as soon as possible to avoid node downtime.
 
-There is no need to upgrade mainnet nodes from 2.15.0 to 2.15.1 (but it's fine to do so).
 
 ---
 
